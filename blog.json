@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "using-ai-in-academic-research-where-to-draw-the-line",
+    "title": "Using AI in academic research: where to draw the line",
+    "date": "2026-11-29",
+    "author": "Dr. Aftab Ara",
+    "tags": ["genai", "highered"],
+    "excerpt": "Three common uses of AI in research, and three questions that help you decide which ones are acceptable.",
+    "body": [
+      "AI tools are now part of how many researchers read, write and even review. Journals and universities are still writing their rules, so researchers are often left to decide alone. The result is a lot of confusion about what is fine and what is not.",
+      "Saying \"AI is fine\" or \"AI is cheating\" is too simple. Here are three situations that look similar but are not.",
+      "## Three situations",
+      "- A PhD student uses an AI tool to fix the grammar in her paper and does not mention it.",
+      "- A reviewer pastes a confidential manuscript into an AI tool to help write his review.",
+      "- An author uses AI to summarise 40 papers, then cites them without opening any of them.",
+      "## Three questions that help",
+      "Almost every case can be sorted with three questions.",
+      "- Was the use disclosed? Some journals and publishers ask authors to say when and how AI was used. Check the policy of the journal you are writing for.",
+      "- Was confidential or personal data shared? Many AI tools store or process what you type in. Manuscripts under review, unpublished data and participants' information should not be pasted into them without permission. Check the tool's terms.",
+      "- Did a human check the result and take responsibility for it? AI tools can make mistakes, including references that do not exist. The author is accountable for every sentence and every citation.",
+      "## Applying them",
+      "The first case is usually low risk. Language editing is common, but you should still follow the journal's disclosure rules.",
+      "The second case is the most serious. Reviewers are trusted with unpublished work, and publishers' peer review policies generally do not allow sharing manuscripts with outside AI tools. If you review for a journal, read its policy first.",
+      "The third case is a problem with or without AI. Citing a paper you have not read is poor practice, and AI makes it easier to do by accident.",
+      "## A note for supervisors and editors",
+      "Clear guidance helps early-career researchers most. A short written policy, even half a page, saves a lot of worry. It should say what is allowed, what must be disclosed, and what data must never be shared.",
+      "## Join the conversation",
+      "These questions sit at the centre of our work at Ethigov. Our founder has co-authored a conference paper on practitioners' perspectives on ChatGPT in academic research.",
+      "Where would you draw the line? If you work on research ethics, higher education or AI governance and would like to write about this with us, use the Join Us page or email ethigov.collab@gmail.com.",
+      "This post gives general principles, not institutional or legal advice. Always check the rules of your own university and the journals you work with."
+    ]
+  }
+]
